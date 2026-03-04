@@ -21,13 +21,18 @@ Uses the Apple Silicon accelerometer (Bosch BMI286 IMU via IOKit HID) to detect 
 
 ## Install
 
-Download from the [latest release](https://github.com/taigrr/spank/releases/latest).
-
-Or build from source:
+You can build and install the latest version from source:
 
 ```bash
-go install github.com/taigrr/spank@latest
+go install github.com/notableadii/spank-m1@latest
 ```
+
+> **For M1 Mac Users:**
+> Because M1 Macs do not have the required accelerometer, you must run it in microphone mode. After installation, launch it using:
+>
+> ```bash
+> spank-m1 --mic
+> ```
 
 ## Usage
 
